@@ -2,7 +2,7 @@
   "completedTopics": [
     "Data Science"
   ],
-  "currentTopic": null,
+  "currentTopic": "Augmented Reality",
   "pdfs": [
     {
       "topic": "Data Science",
@@ -27,26 +27,27 @@
     }
   ],
   "logs": [
-    "ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ°ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Started researching: Internet of Things ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ 5/27/2026, 5:58:57 PM",
-    "ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ°ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Writing Volume 1 of 3 for: Internet of Things",
-    "ÃÂÃÂÃÂÃÂ°ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Started researching: Data Science ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ 5/27/2026, 5:59:28 PM",
-    "ÃÂÃÂÃÂÃÂ°ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Writing Volume 1 of 3 for: Data Science",
-    "ÃÂÃÂ°ÃÂÃÂÃÂÃÂÃÂÃÂ Started researching: Machine Learning ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ 5/27/2026, 6:02:20 PM",
+    "ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ°ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Started researching: Internet of Things ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ 5/27/2026, 5:58:57 PM",
+    "ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ°ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Writing Volume 1 of 3 for: Internet of Things",
+    "ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ°ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Started researching: Data Science ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ 5/27/2026, 5:59:28 PM",
+    "ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ°ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Writing Volume 1 of 3 for: Data Science",
+    "ÃÂÃÂÃÂÃÂ°ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Started researching: Machine Learning ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ 5/27/2026, 6:02:20 PM",
+    "ÃÂÃÂÃÂÃÂ°ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Writing Volume 1 of 3 for: Machine Learning",
+    "ÃÂÃÂ°ÃÂÃÂÃÂÃÂÃÂÃÂ Started researching: Machine Learning ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ 5/27/2026, 6:03:56 PM",
     "ÃÂÃÂ°ÃÂÃÂÃÂÃÂÃÂÃÂ Writing Volume 1 of 3 for: Machine Learning",
-    "ÃÂ°ÃÂÃÂÃÂ Started researching: Machine Learning ÃÂ¢ÃÂÃÂ 5/27/2026, 6:03:56 PM",
-    "ÃÂ°ÃÂÃÂÃÂ Writing Volume 1 of 3 for: Machine Learning",
-    "Ã°ÂÂÂ Started researching: Quantum Computing Ã¢ÂÂ 5/27/2026, 6:04:26 PM",
-    "Ã°ÂÂÂ Writing Volume 1 of 3 for: Quantum Computing",
-    "ð Started researching: Natural Language Processing â 5/29/2026, 4:06:01 AM",
-    "ð Writing Volume 1 of 3 for: Natural Language Processing",
-    "🔍 Started researching: Data Science — 6/10/2026, 11:37:59 PM",
-    "📝 Writing Volume 1 of 3 for: Data Science",
-    "✅ Published: Data Science Volume 1",
-    "📝 Writing Volume 2 of 3 for: Data Science",
-    "✅ Published: Data Science Volume 2",
-    "📝 Writing Volume 3 of 3 for: Data Science",
-    "✅ Published: Data Science Volume 3",
-    "🎉 Completed all volumes for: Data Science"
+    "ÃÂ°ÃÂÃÂÃÂ Started researching: Quantum Computing ÃÂ¢ÃÂÃÂ 5/27/2026, 6:04:26 PM",
+    "ÃÂ°ÃÂÃÂÃÂ Writing Volume 1 of 3 for: Quantum Computing",
+    "Ã°ÂÂÂ Started researching: Natural Language Processing Ã¢ÂÂ 5/29/2026, 4:06:01 AM",
+    "Ã°ÂÂÂ Writing Volume 1 of 3 for: Natural Language Processing",
+    "ð Started researching: Data Science â 6/10/2026, 11:37:59 PM",
+    "ð Writing Volume 1 of 3 for: Data Science",
+    "â Published: Data Science Volume 1",
+    "ð Writing Volume 2 of 3 for: Data Science",
+    "â Published: Data Science Volume 2",
+    "ð Writing Volume 3 of 3 for: Data Science",
+    "â Published: Data Science Volume 3",
+    "ð Completed all volumes for: Data Science",
+    "🔍 Started researching: Augmented Reality — 12/18/2026, 9:01:35 PM"
   ],
-  "lastUpdated": "2026-06-10T23:38:12.805Z"
+  "lastUpdated": "2026-12-18T21:01:35.831Z"
 }

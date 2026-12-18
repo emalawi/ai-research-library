@@ -31,6 +31,13 @@
       "url": "https://emalawi.github.io/ai-research-library/pdfs/augmented-reality-volume-1.html",
       "date": "12/18/2026",
       "fileName": "pdfs/augmented-reality-volume-1.html"
+    },
+    {
+      "topic": "Augmented Reality",
+      "volume": 2,
+      "url": "https://emalawi.github.io/ai-research-library/pdfs/augmented-reality-volume-2.html",
+      "date": "12/18/2026",
+      "fileName": "pdfs/augmented-reality-volume-2.html"
     }
   ],
   "logs": [
@@ -57,7 +64,8 @@
     "🔍 Started researching: Augmented Reality — 12/18/2026, 9:01:35 PM",
     "📝 Writing Volume 1 of 3 for: Augmented Reality",
     "✅ Published: Augmented Reality Volume 1",
-    "📝 Writing Volume 2 of 3 for: Augmented Reality"
+    "📝 Writing Volume 2 of 3 for: Augmented Reality",
+    "✅ Published: Augmented Reality Volume 2"
   ],
-  "lastUpdated": "2026-12-18T21:01:42.094Z"
+  "lastUpdated": "2026-12-18T21:01:44.382Z"
 }
